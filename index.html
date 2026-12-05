@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Task Manager</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 800px; margin: 20px auto; padding: 0 12px; }
+    .task-item { border: 1px solid #ccc; border-radius: 6px; padding: 8px; margin: 8px 0; }
+    .task-item.done .task-title { text-decoration: line-through; }
+    .error { color: #b00020; }
+    input, button { margin: 2px; padding: 4px; }
+  </style>
+</head>
+<body>
+  <h1>Task Manager</h1>
+  <p>Student ID: <span id="student-id">72920</span> ·
+     <a id="contribution-link" href="contribution.html">Contribution page</a></p>
+  <p id="status-message"></p>
+
+  <form id="task-form">
+    <input id="task-title" placeholder="Title" required>
+    <input id="task-description" placeholder="Description">
+    <button type="submit" id="task-submit">Add task</button>
+  </form>
+
+  <div id="task-list"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
