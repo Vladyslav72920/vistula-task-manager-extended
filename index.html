@@ -9,21 +9,39 @@
     .task-item { border: 1px solid #ccc; border-radius: 6px; padding: 8px; margin: 8px 0; }
     .task-item.done .task-title { text-decoration: line-through; }
     .error { color: #b00020; }
-    input, button { margin: 2px; padding: 4px; }
+    input, select, button { margin: 2px; padding: 4px; }
   </style>
 </head>
 <body>
   <h1>Task Manager</h1>
   <p>Student ID: <span id="student-id">72920</span> ·
-     <a id="contribution-link" href="contribution.html">Contribution page</a></p>
+     <a href="statistics.html">Statistics</a> · <a href="info.json">info.json</a></p>
   <p id="status-message"></p>
 
+  <h2>Categories</h2>
+  <form id="category-form">
+    <input id="category-name" placeholder="New category" required>
+    <button type="submit">Add category</button>
+  </form>
+
+  <h2>Task</h2>
   <form id="task-form">
     <input id="task-title" placeholder="Title" required>
     <input id="task-description" placeholder="Description">
+    <select id="task-category"></select>
     <button type="submit" id="task-submit">Add task</button>
+    <button type="button" id="task-cancel" hidden>Cancel</button>
   </form>
 
+  <h2>Filters</h2>
+  <select id="filter-category"></select>
+  <select id="filter-status">
+    <option value="">All statuses</option>
+    <option value="false">Incomplete</option>
+    <option value="true">Completed</option>
+  </select>
+
+  <h2>Tasks</h2>
   <div id="task-list"></div>
 
   <script src="app.js"></script>
