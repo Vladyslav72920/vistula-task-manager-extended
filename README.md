@@ -78,5 +78,5 @@ Example PATCH body for `/tasks?id=eq.1`:
 
 ## Pull Requests
 
-- Partner's PR into this repository: 
+- Partner's PR into this repository: https://github.com/Vladyslav72920/vistula-task-manager-extended/pull/1
 - My PR into partner's repository: https://github.com/venya72348/vistula-task-manager-extended/pull/1
